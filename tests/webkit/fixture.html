@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko" style="margin-right: 19px">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; frame-src about:; style-src 'unsafe-inline'; form-action 'none'">
+  <title>로컬 비교 페이지</title>
+  <style>
+    body { margin: 0; padding-top: 3rem; }
+    header { position: fixed; top: 0; left: 0; right: 0; height: 3rem; }
+    .floating { position: fixed; bottom: 8px; right: 14px; width: 64px; height: 32px }
+    .viewport { width: 100vw; min-width: 100vw; }
+    main { min-height: 2200px; }
+    textarea { display: block; }
+    .invisible { display: none; }
+  </style>
+</head>
+<body>
+  <header>자료 목록</header>
+  <div class="floating"></div>
+  <div class="viewport"></div>
+  <main>
+    <h1>여행 계획</h1>
+    <p id="passage">가격 <strong>비교</strong><span class="invisible">비공개 금액</span> 결과</p>
+    <a id="guide" href="https://luma.invalid/guide">안내 문서</a>
+    <a href="https://luma.invalid/delete">삭제하기</a>
+    <p>https://luma.invalid/compare?token=비공개#private</p>
+    <form>
+      <label for="draft">비교 메모</label>
+      <textarea id="draft"></textarea>
+      <input type="text" placeholder="기존 입력" value="비공개">
+      <input type="hidden" value="비공개">
+      <button type="submit">최종 제출</button>
+    </form>
+    <div contenteditable="true">비공개 편집 중</div>
+  </main>
+</body>
+</html>

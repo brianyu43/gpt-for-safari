@@ -1,0 +1,33 @@
+node_modules/
+extension/dist/
+build/
+tests/e2e/results/
+.DS_Store
+# Third-party reference archive (read-only, not ours to redistribute)
+Chrome-Extensions/
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# Local accounts, configuration and signing material
+.env
+.env.*
+*.p12
+*.pfx
+*.cer
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.keychain*
+*.xcconfig
+*.sha1
+*.log
+*.dmg
+*.zip
+*.app/
+*.appex/
+DerivedData/
+Conversations/
+Bridge/
+Signing/

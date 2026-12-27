@@ -1,0 +1,17 @@
+{
+  "extension_name": {
+    "message": "GPT for Safari"
+  },
+  "extension_description": {
+    "message": "Ask ChatGPT about the passages and tabs you choose and approve actions in Safari."
+  },
+  "toggle": {
+    "message": "Toggle the GPT for Safari chat panel"
+  },
+  "selection": {
+    "message": "Ask GPT for Safari about selection"
+  },
+  "page": {
+    "message": "Open GPT for Safari"
+  }
+}

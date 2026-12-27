@@ -1,0 +1,17 @@
+{
+  "extension_name": {
+    "message": "GPT for Safari"
+  },
+  "extension_description": {
+    "message": "Safari에서 선택한 문장과 탭을 ChatGPT에 물어보고, 승인한 동작만 실행합니다."
+  },
+  "toggle": {
+    "message": "GPT for Safari 패널 열기 또는 닫기"
+  },
+  "selection": {
+    "message": "선택한 내용 질문하기"
+  },
+  "page": {
+    "message": "GPT for Safari 열기"
+  }
+}
